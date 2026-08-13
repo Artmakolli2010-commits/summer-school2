@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumen — AI Chat Assistant</title>
+  <!-- Design file -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Main app container -->
+  <div class="app">
+
+    <!-- Header -->
+    <header class="app__header">
+      <h1 class="app__title">Lumen</h1>
+      <p class="app__subtitle">Ask anything — get an answer.</p>
+    </header>
+
+    <!-- Chat area: messages appear here -->
+    <main class="chat" id="chat">
+      <!-- Messages are added here by script.js -->
+      <div class="chat__empty" id="chatEmpty">
+        <p>👋 Welcome! Type a question below to get started.</p>
+      </div>
+    </main>
+
+    <!-- Input bar -->
+    <footer class="input-bar">
+      <input
+        type="text"
+        id="questionInput"
+        class="input-bar__field"
+        placeholder="Ask the AI a question..."
+        autocomplete="off"
+      />
+      <button id="sendButton" class="input-bar__button">Send</button>
+    </footer>
+
+  </div>
+
+  <!-- JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
